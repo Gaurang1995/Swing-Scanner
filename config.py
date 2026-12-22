@@ -11,7 +11,7 @@ STOCK_LIST_CSV = DATA_DIR / "Equity_stocks.csv"
 FUNDAMENTALS_CSV = DATA_DIR / "fundamentals_quarterly.csv"
 
 # ---- Download -------------------------------------------------------------
-HISTORY_DAYS = 1400         # calendar days; RS rating needs ~252 bars + 6 months scan
+HISTORY_DAYS = 800          # calendar days; RS rating needs ~252 bars + 6 months scan
 MIN_BARS = 260              # skip stocks with less history (also needed for RS rating)
 CHUNK_SIZE = 50             # tickers per Yahoo request
 MAX_WORKERS = 6             # parallel download threads
@@ -25,7 +25,7 @@ MIN_PRICE = 20.0            # Rs
 MIN_AVG_TURNOVER = 5e7      # Rs 5 crore average daily turnover (20-day)
 
 # ---- Scan window ----------------------------------------------------------
-SCAN_MONTHS = 24            # Excel contains every signal of the last N months
+SCAN_MONTHS = 6             # Excel contains every signal of the last N months
 
 # ---- Market filter --------------------------------------------------------
 USE_MARKET_FILTER = True    # Nifty close must be above its 50 DMA
@@ -48,17 +48,7 @@ ROUND_TRIP_COST = 0.0015          # 0.15% brokerage + slippage per round trip
 CAPITAL = 100000
 RISK_PER_TRADE = 0.01             # 1% of capital
 
-# ---- Portfolio test sheet -------------------------------------------------
-PORTFOLIO_CAPITAL = 100000
-PORTFOLIO_PER_TRADE = 20000       # max 5 positions
-PORTFOLIO_START = "2026-07-01"
-PORTFOLIO_END = "2026-12-31"
-
-# ---- Optional fundamental filter (from fundamentals_quarterly.csv) --------
-USE_FUNDAMENTAL_FILTER = False    # True => latest quarter EPS growth > 0 and sales growth > 0
-Q_LAG_DAYS = 45                   # results available 45 days after Q1-Q3 quarter end
-ANNUAL_LAG_DAYS = 69              # 69 days after March quarter (Q4/annual)
-
-# ---- Side-by-side test (sheet "Compare") -----------------------------------
-COMPARE_STOPS = [0.05, 0.06, 0.08]
-COMPARE_RSI = [5, 10]
+# ---- Paper trading ---------------------------------------------------------
+PER_TRADE = 20000                 # Rs per trade
+MAX_POSITIONS = 5
+RECENT_DAYS = 4                   # trading days shown in the "Last 4 Days" sheet
