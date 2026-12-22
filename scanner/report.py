@@ -77,7 +77,7 @@ def _summary(wb, n_rows):
         ws[f"J{r}"].number_format = "0.0"
     notes = [
         "Assumptions (edit in config.py):",
-        f"- Market filter: Nifty above {C.MARKET_SMA} DMA = {C.USE_MARKET_FILTER}; liquidity: 20-day turnover >= Rs {C.MIN_AVG_TURNOVER/1e7:.0f} cr.",
+        f"- Market filter: Nifty above {C.MARKET_MA_PERIOD} {C.MARKET_MA_TYPE} = {C.USE_MARKET_FILTER}; liquidity: 20-day turnover >= Rs {C.MIN_AVG_TURNOVER/1e7:.0f} cr.",
         f"- RS rating computed from prices (not in uploaded CSVs): RSI2 needs >= {C.RSI2_MIN_RS}, EMA20 needs >= {C.EMA_MIN_RS}.",
         f"- Round-trip cost {C.ROUND_TRIP_COST*100:.2f}% deducted from every trade. WIN = net return > 0 (break-even stops count as LOSS).",
         "- Earnings dates are not in the data, so trades near results are NOT filtered out.",
