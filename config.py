@@ -11,7 +11,7 @@ STOCK_LIST_CSV = DATA_DIR / "Equity_stocks.csv"
 FUNDAMENTALS_CSV = DATA_DIR / "fundamentals_quarterly.csv"
 
 # ---- Download -------------------------------------------------------------
-HISTORY_DAYS = 800          # calendar days; RS rating needs ~252 bars + 6 months scan
+HISTORY_DAYS = 1400         # calendar days; RS rating needs ~252 bars + 6 months scan
 MIN_BARS = 260              # skip stocks with less history (also needed for RS rating)
 CHUNK_SIZE = 50             # tickers per Yahoo request
 MAX_WORKERS = 6             # parallel download threads
@@ -20,11 +20,12 @@ BENCHMARK = "^NSEI"         # Nifty 50 for the market filter
 
 # ---- Universe filters -----------------------------------------------------
 EXCLUDE_SUFFIX_REGEX = r"-(?:RE\d*|W\d*|BE|BZ|B|SM|ST)$"   # rights, warrants, trade-to-trade etc.
+ETF_NAME_REGEX = r"\bETF|\bBeES\b|Exchange Traded Fund|Liquid Rate"   # funds are not stocks
 MIN_PRICE = 20.0            # Rs
 MIN_AVG_TURNOVER = 5e7      # Rs 5 crore average daily turnover (20-day)
 
 # ---- Scan window ----------------------------------------------------------
-SCAN_MONTHS = 6             # Excel contains every signal of the last N months
+SCAN_MONTHS = 24            # Excel contains every signal of the last N months
 
 # ---- Market filter --------------------------------------------------------
 USE_MARKET_FILTER = True    # Nifty close must be above its 50 DMA
@@ -57,3 +58,7 @@ PORTFOLIO_END = "2026-12-31"
 USE_FUNDAMENTAL_FILTER = False    # True => latest quarter EPS growth > 0 and sales growth > 0
 Q_LAG_DAYS = 45                   # results available 45 days after Q1-Q3 quarter end
 ANNUAL_LAG_DAYS = 69              # 69 days after March quarter (Q4/annual)
+
+# ---- Side-by-side test (sheet "Compare") -----------------------------------
+COMPARE_STOPS = [0.05, 0.06, 0.08]
+COMPARE_RSI = [5, 10]

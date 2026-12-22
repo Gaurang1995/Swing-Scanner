@@ -18,6 +18,7 @@ from scanner.fundamentals import load_fundamentals, attach_fundamentals
 from scanner.strategies import scan_symbol
 from scanner.report import write_excel
 from scanner.portfolio import build_portfolio
+from scanner.compare import run_compare, add_compare_sheet
 
 
 def main():
@@ -63,10 +64,11 @@ def main():
           f"{'ON (bullish)' if bool(mkt.iloc[-1]) else f'OFF (below {C.MARKET_MA_PERIOD} {C.MARKET_MA_TYPE})'}")
 
     # Step 5-6: scan every stock
-    trades, latest = [], []
+    trades, latest, frames = [], [], []
     for t, df in tqdm(prices.items(), desc="Scanning", unit="stk"):
         sym = t.replace(".NS", "")
         d = add_indicators(df)
+        frames.append((sym, names.get(t, sym), d, rs_panel[t]))
         tr, lt = scan_symbol(sym, names.get(t, sym), d, rs_panel[t], mkt, scan_start)
         trades += tr; latest += lt
     trades, latest = pd.DataFrame(trades), pd.DataFrame(latest)
@@ -94,6 +96,7 @@ def main():
     C.OUTPUT_DIR.mkdir(exist_ok=True)
     out = C.OUTPUT_DIR / f"swing_scan_{datetime.now():%Y%m%d_%H%M}.xlsx"
     write_excel(trades, latest, rs_table, build_portfolio(trades), out)
+    add_compare_sheet(out, run_compare(frames, mkt, scan_start, last_date), scan_start, last_date)
     print(f"[done] {len(trades)} trades, {len(latest)} fresh signals -> {out}")
 
 
