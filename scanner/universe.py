@@ -22,6 +22,10 @@ def load_universe() -> pd.DataFrame:
 
     df = df.drop_duplicates("symbol")
     df = df[~df["symbol"].str.contains(config.EXCLUDE_SUFFIX_REGEX, flags=re.I, regex=True)]
+    etf = df["name"].astype(str).str.contains(config.ETF_NAME_REGEX, case=False, regex=True) | (
+        (df["name"].astype(str).str.upper() == df["symbol"]) & df["symbol"].str.contains("NIFTY|GOLD|SILVER"))
+    print(f"[universe] removed {int(etf.sum())} ETFs/funds")
+    df = df[~etf]
     df = df[df["list_close"] >= config.MIN_PRICE]
     df = df[["symbol", "name", "list_close", "list_volume"]].reset_index(drop=True)
     df["ticker"] = df["symbol"] + ".NS"
