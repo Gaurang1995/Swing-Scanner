@@ -28,37 +28,30 @@ SCAN_MONTHS = 6             # Excel contains every signal of the last N months
 
 # ---- Market filter --------------------------------------------------------
 USE_MARKET_FILTER = True    # Nifty close must be above its 50 DMA
-MARKET_MA_TYPE = "EMA"      # "EMA" or "SMA"
-MARKET_MA_PERIOD = 9        # Nifty close must be above this average
+MARKET_MA_TYPE = "SMA"      # "EMA" or "SMA"
+MARKET_MA_PERIOD = 50       # Nifty close must be above this average
 
 # ---- RS rating (O'Neil/IBD style, computed from prices: 1-99) -------------
 RS_WEIGHTS = {63: 0.4, 126: 0.2, 189: 0.2, 252: 0.2}
 
 # ---- Strategy 1: RSI(2) dip in uptrend ------------------------------------
 RSI2_MIN_RS = 50
-RSI2_ENTRY_BELOW = 10
+RSI2_ENTRY_BELOW = 5 
 RSI2_EXIT_ABOVE = 70
 RSI2_MAX_DIST_FROM_HIGH = 0.25    # within 25% of 52-week high
 RSI2_STOP_PCT = 0.08              # disaster stop 8% below entry
 RSI2_TIME_STOP_DAYS = 7           # exit after 7 trading days
 
-# ---- Strategy 2: 20 EMA bounce --------------------------------------------
-EMA_MIN_RS = 70
-EMA_MAX_DIST_FROM_HIGH = 0.20
-EMA_RISING_LOOKBACK = 5           # EMA20 today > EMA20 5 bars ago
-EMA_TOUCH_TOLERANCE = 0.01        # low within 1% above EMA20 counts as touch
-EMA_MAX_CLOSE_BELOW = 0.03        # no close more than 3% below EMA20 in the pullback
-EMA_PULLBACK_BARS = 5
-EMA_MIN_DEPTH, EMA_MAX_DEPTH = 0.03, 0.15   # pullback depth from 10-bar high
-EMA_BULL_CLOSE_POS = 0.60         # close in the top 40% of the day's range
-EMA_MAX_RISK_PCT = 0.08           # skip if stop is more than 8% away
-EMA_TARGET_R = 1.5
-EMA_TIME_STOP_DAYS = 10
-
 # ---- Costs & sizing -------------------------------------------------------
 ROUND_TRIP_COST = 0.0015          # 0.15% brokerage + slippage per round trip
 CAPITAL = 100000
 RISK_PER_TRADE = 0.01             # 1% of capital
+
+# ---- Portfolio test sheet -------------------------------------------------
+PORTFOLIO_CAPITAL = 100000
+PORTFOLIO_PER_TRADE = 20000       # max 5 positions
+PORTFOLIO_START = "2026-07-01"
+PORTFOLIO_END = "2026-12-31"
 
 # ---- Optional fundamental filter (from fundamentals_quarterly.csv) --------
 USE_FUNDAMENTAL_FILTER = False    # True => latest quarter EPS growth > 0 and sales growth > 0

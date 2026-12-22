@@ -1,4 +1,4 @@
-"""Swing Scanner: RSI(2) dip + 20 EMA bounce (long only, NSE).
+"""Swing Scanner: RSI(2) dip (long only, NSE).
 Usage:  python main.py                 # full run
         python main.py --use-cache     # reuse today's downloaded prices
         python main.py --demo          # offline test with synthetic data
@@ -17,6 +17,7 @@ from scanner.rs_rating import compute_rs_panel
 from scanner.fundamentals import load_fundamentals, attach_fundamentals
 from scanner.strategies import scan_symbol
 from scanner.report import write_excel
+from scanner.portfolio import build_portfolio
 
 
 def main():
@@ -56,7 +57,8 @@ def main():
     mkt = (bench["Close"] > bma) if C.USE_MARKET_FILTER else pd.Series(True, index=bench.index)
     rs_panel = compute_rs_panel(prices)
     last_date = max(d.index[-1] for d in prices.values())
-    scan_start = last_date - pd.DateOffset(months=C.SCAN_MONTHS)
+    scan_start = min(last_date - pd.DateOffset(months=C.SCAN_MONTHS),
+                     pd.Timestamp(C.PORTFOLIO_START) - pd.DateOffset(days=10))
     print(f"[scan] window {scan_start:%d-%b-%Y} -> {last_date:%d-%b-%Y} | Nifty filter today: "
           f"{'ON (bullish)' if bool(mkt.iloc[-1]) else f'OFF (below {C.MARKET_MA_PERIOD} {C.MARKET_MA_TYPE})'}")
 
@@ -91,7 +93,7 @@ def main():
     # Step 8: Excel
     C.OUTPUT_DIR.mkdir(exist_ok=True)
     out = C.OUTPUT_DIR / f"swing_scan_{datetime.now():%Y%m%d_%H%M}.xlsx"
-    write_excel(trades, latest, rs_table, out)
+    write_excel(trades, latest, rs_table, build_portfolio(trades), out)
     print(f"[done] {len(trades)} trades, {len(latest)} fresh signals -> {out}")
 
 
