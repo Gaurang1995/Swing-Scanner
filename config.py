@@ -28,7 +28,8 @@ SCAN_MONTHS = 6             # Excel contains every signal of the last N months
 
 # ---- Market filter --------------------------------------------------------
 USE_MARKET_FILTER = True    # Nifty close must be above its 50 DMA
-MARKET_SMA = 50
+MARKET_MA_TYPE = "EMA"      # "EMA" or "SMA"
+MARKET_MA_PERIOD = 9        # Nifty close must be above this average
 
 # ---- RS rating (O'Neil/IBD style, computed from prices: 1-99) -------------
 RS_WEIGHTS = {63: 0.4, 126: 0.2, 189: 0.2, 252: 0.2}

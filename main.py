@@ -49,13 +49,16 @@ def main():
         raise SystemExit("No price data (check internet / Yahoo rate limit) - try again or use --use-cache")
 
     # Step 3-4: market filter + RS rating
-    bsma = bench["Close"].rolling(C.MARKET_SMA).mean()
-    mkt = (bench["Close"] > bsma) if C.USE_MARKET_FILTER else pd.Series(True, index=bench.index)
+    if C.MARKET_MA_TYPE == "EMA":
+        bma = bench["Close"].ewm(span=C.MARKET_MA_PERIOD, adjust=False).mean()
+    else:
+        bma = bench["Close"].rolling(C.MARKET_MA_PERIOD).mean()
+    mkt = (bench["Close"] > bma) if C.USE_MARKET_FILTER else pd.Series(True, index=bench.index)
     rs_panel = compute_rs_panel(prices)
     last_date = max(d.index[-1] for d in prices.values())
     scan_start = last_date - pd.DateOffset(months=C.SCAN_MONTHS)
     print(f"[scan] window {scan_start:%d-%b-%Y} -> {last_date:%d-%b-%Y} | Nifty filter today: "
-          f"{'ON (bullish)' if bool(mkt.iloc[-1]) else 'OFF (below 50 DMA)'}")
+          f"{'ON (bullish)' if bool(mkt.iloc[-1]) else f'OFF (below {C.MARKET_MA_PERIOD} {C.MARKET_MA_TYPE})'}")
 
     # Step 5-6: scan every stock
     trades, latest = [], []
