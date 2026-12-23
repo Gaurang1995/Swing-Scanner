@@ -1,4 +1,4 @@
-"""Swing Scanner: RSI(2) dip (long only, NSE) - paper trading report.
+"""Swing Scanner: RSI(2) dip, VCP, Bollinger squeeze (long only, NSE) - paper trading report.
 Usage:  python main.py | python main.py --use-cache | python main.py --demo
 """
 import argparse
@@ -13,6 +13,8 @@ from scanner.downloader import download_prices
 from scanner.indicators import add_indicators
 from scanner.rs_rating import compute_rs_panel
 from scanner.strategies import scan_symbol
+from scanner.breakouts import scan_breakouts, eps_table
+from scanner.fundamentals import load_fundamentals
 from scanner.report import write_excel
 
 
@@ -45,26 +47,28 @@ def main():
     recent_from = rs_panel.index[-C.RECENT_DAYS]
 
     trades, fresh, now = [], [], {}
+    eps = eps_table(load_fundamentals())
     for t, df in tqdm(prices.items(), desc="Scanning", unit="stk"):
         sym = t.replace(".NS", "")
         d = add_indicators(df)
         tr, lt = scan_symbol(sym, names.get(t, sym), d, rs_panel[t], mkt, start)
+        tr2, lt2 = scan_breakouts(sym, names.get(t, sym), d, rs_panel[t], mkt, start, eps)
+        tr, lt = tr + tr2, lt + lt2
         trades += tr
         fresh += [x for x in lt if x["signal_date"] == as_of]     # ignore stale/suspended stocks
         now[sym] = {"last_close": round(float(d["Close"].iat[-1]), 2),
-                    "sma5": round(float(d["SMA5"].iat[-1]), 2), "rsi2_now": round(float(d["RSI2"].iat[-1]), 1)}
+                    "sma5": round(float(d["SMA5"].iat[-1]), 2), "rsi2_now": round(float(d["RSI2"].iat[-1]), 1),
+                    "middle_band": round(float(d["Close"].tail(C.BB_LEN).mean()), 2)}
 
-    def finish(rows):
-        f = pd.DataFrame(rows)
-        if len(f):
-            f["rsi2_at_signal"] = f["setup"].str.replace("RSI2=", "").astype(float)
-        return f
+    trades, fresh = pd.DataFrame(trades), pd.DataFrame(fresh)
 
-    trades, fresh = finish(trades), finish(fresh)
+    def rank(r):      # RSI2: lowest RSI first; breakouts: highest RS first
+        key = float(r["setup"].split("=")[1]) if r["strategy"] == "RSI2 Dip" else -r["rs_rating"]
+        return r["strategy"], key
 
     recent = []
     if len(fresh):
-        for r in fresh.sort_values("rsi2_at_signal").to_dict("records"):
+        for r in sorted(fresh.to_dict("records"), key=rank):
             r.update(action="BUY next open", entry=None, stop=None, qty=int(C.PER_TRADE // r["close"]), **now[r["symbol"]])
             recent.append(r)
     if len(trades):
@@ -76,7 +80,7 @@ def main():
             else:
                 r.update(action="EXITED")
             recent.append(r)
-        trades = trades.sort_values(["signal_date", "symbol"], ascending=[False, True])
+        trades = trades.sort_values(["strategy", "signal_date", "symbol"], ascending=[True, False, True])
 
     C.OUTPUT_DIR.mkdir(exist_ok=True)
     out = C.OUTPUT_DIR / f"swing_scan_{datetime.now():%Y%m%d_%H%M}.xlsx"

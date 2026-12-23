@@ -52,3 +52,29 @@ RISK_PER_TRADE = 0.01             # 1% of capital
 PER_TRADE = 20000                 # Rs per trade
 MAX_POSITIONS = 5
 RECENT_DAYS = 4                   # trading days shown in the "Last 4 Days" sheet
+
+# ---- VCP --------------------------------------------------------------------
+VCP_MIN_RS = 70                   # RS must be above this
+VCP_EPS_ACCEL = 15                # latest qtr EPS growth % minus previous qtr growth %, in points
+VCP_PIVOT_BARS = 3                # swing high = highest of 3 bars each side
+VCP_BASE_LOOKBACK = 120
+VCP_MAX_CONTRACTIONS = 3
+VCP_MIN_SWING = 0.03              # smaller dips are noise, not a contraction
+VCP_MAX_FIRST_DEPTH = 0.35
+VCP_MAX_FINAL_DEPTH = 0.08
+VCP_VOL_MULT = 1.5
+VCP_MAX_GAP = 0.03                # skip if next open is >3% above breakout level
+VCP_STOP, VCP_TARGET, VCP_DAYS = 0.05, 0.15, 10
+
+# ---- Bollinger squeeze breakout ---------------------------------------------
+BB_LEN, BB_SD = 20, 2.0
+BB_RANK_LOOKBACK = 126            # about 6 months
+BB_SQUEEZE_PCT = 0.15
+BB_SQUEEZE_RECENT = 5
+BB_MIN_RS = 70
+BB_VOL_MULT = 1.5
+BB_MAX_RISK = 0.08
+
+# ---- Result publication lag (for point-in-time EPS) --------------------------
+Q_LAG_DAYS = 45                   # after Q1-Q3 quarter end
+ANNUAL_LAG_DAYS = 69              # after March quarter
