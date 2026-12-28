@@ -1,0 +1,30 @@
+name: BB Trap scanner
+on:
+  schedule:
+    - cron: "0 12 * * 1-5"        # 5:30 PM IST, Mon-Fri
+  workflow_dispatch:
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    defaults:
+      run:
+        working-directory: scanners
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Run scanner
+        run: >
+          jupyter nbconvert --to notebook --execute bb_trap.ipynb
+          --output run_bb_trap.ipynb
+          --ExecutePreprocessor.timeout=-1
+          --ExecutePreprocessor.kernel_name=python3
+      - name: Upload results
+        uses: actions/upload-artifact@v4
+        with:
+          name: bb_trap-results
+          if-no-files-found: error
+          path: scanners/BB_Trap_Signals.xlsx

@@ -1,0 +1,30 @@
+name: BB VCP scanner
+on:
+  schedule:
+    - cron: "30 11 * * 1-5"        # 5:00 PM IST, Mon-Fri
+  workflow_dispatch:
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    defaults:
+      run:
+        working-directory: scanners
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Run scanner
+        run: >
+          jupyter nbconvert --to notebook --execute bb_vcp.ipynb
+          --output run_bb_vcp.ipynb
+          --ExecutePreprocessor.timeout=-1
+          --ExecutePreprocessor.kernel_name=python3
+      - name: Upload results
+        uses: actions/upload-artifact@v4
+        with:
+          name: bb_vcp-results
+          if-no-files-found: error
+          path: scanners/BB_VCP_Condition_1_Scan_*.xlsx
