@@ -1,5 +1,4 @@
 """Step 2 - Parallel price download (Yahoo Finance) with tqdm progress and daily cache."""
-from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date, timedelta
 import pickle
 import time
@@ -35,7 +34,7 @@ def _fetch_chunk(tickers, start, end):
     for attempt in range(config.RETRIES):
         try:
             raw = yf.download(tickers, start=start, end=end, interval="1d", auto_adjust=True,
-                              group_by="ticker", threads=False, progress=False)
+                              group_by="ticker", threads=config.MAX_WORKERS, progress=False)
             got = _split(raw, tickers)
             if got:
                 return got
@@ -57,12 +56,11 @@ def download_prices(tickers: list, use_cache: bool = False) -> dict:
     chunks = [tickers[i:i + config.CHUNK_SIZE] for i in range(0, len(tickers), config.CHUNK_SIZE)]
 
     prices = {}
-    with ThreadPoolExecutor(max_workers=config.MAX_WORKERS) as pool, \
-            tqdm(total=len(tickers), desc="Downloading", unit="stk") as bar:
-        futures = {pool.submit(_fetch_chunk, c, start, end): c for c in chunks}
-        for fut in as_completed(futures):
-            prices.update(fut.result())
-            bar.update(len(futures[fut]))
+    # One yf.download at a time: concurrent calls share a global buffer and can mix up stocks.
+    with tqdm(total=len(tickers), desc="Downloading", unit="stk") as bar:
+        for c in chunks:
+            prices.update(_fetch_chunk(c, start, end))
+            bar.update(len(c))
 
     missing = len(tickers) - len(prices)
     print(f"[download] got {len(prices)} / {len(tickers)} symbols ({missing} missing/delisted)")
