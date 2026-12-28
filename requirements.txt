@@ -1,8 +1,0 @@
-pandas>=2.2
-numpy
-yfinance
-openpyxl
-tqdm
-requests
-nbconvert
-ipykernel
