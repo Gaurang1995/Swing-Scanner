@@ -1,32 +1,40 @@
 name: Monthly scan
 on:
   schedule:
-    - cron: "30 11 1 * *"        # 5:00 PM IST on the 1st of every month
+    - cron: "30 11 1 * *"        # 5:00 PM IST, 1st of month
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-          cache: pip
-      - run: pip install -r requirements.txt
-      - run: python monthly.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: monthly-scan-excel
-          path: output/monthly_scan_*.xlsx
-          if-no-files-found: error
-      - name: Save Excel to repo
+      - name: Install
+        run: pip install -r requirements.txt
+      - name: Run scanner
         run: |
+          rm -f output/monthly_scan_*.xlsx
+          python monthly.py
+      - name: Upload results
+        uses: actions/upload-artifact@v4
+        with:
+          name: monthly-results
+          if-no-files-found: error
+          path: output/monthly_scan_*.xlsx
+      - name: Replace old output
+        run: |
+          ls output/monthly_scan_*.xlsx
+          rm -rf output/monthly
+          mkdir -p output/monthly
+          mv output/monthly_scan_*.xlsx output/monthly/
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -f output/monthly_scan_*.xlsx
-          git commit -m "Monthly scan $(date +%F)" || echo "Nothing to commit"
-          git pull --rebase
-          git push
+          git add -A -f output
+          git commit -m "Monthly scan $(date +%F)" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 15; done
+          exit 1

@@ -1,22 +1,23 @@
 name: BB Blast scanner
 on:
   schedule:
-    - cron: "30 12 1 * *"        # 6:00 PM IST, 1st of each month
+    - cron: "30 12 1 * *"        # 6:00 PM IST, 1st of month
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   scan:
     runs-on: ubuntu-latest
     timeout-minutes: 350
-    defaults:
-      run:
-        working-directory: scanner
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install -r requirements.txt
+      - name: Install
+        run: pip install -r scanner/requirements.txt
       - name: Run scanner
+        working-directory: scanner
         run: >
           jupyter nbconvert --to notebook --execute bb_blast.ipynb
           --output run_bb_blast.ipynb
@@ -28,3 +29,15 @@ jobs:
           name: bb_blast-results
           if-no-files-found: error
           path: scanner/BB_BLAST_STRATEGY_B_SCANNER_OUTPUT/*.csv
+      - name: Replace old output
+        run: |
+          ls scanner/BB_BLAST_STRATEGY_B_SCANNER_OUTPUT/*.csv
+          rm -rf output/bb_blast
+          mkdir -p output/bb_blast
+          cp scanner/BB_BLAST_STRATEGY_B_SCANNER_OUTPUT/*.csv output/bb_blast/
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A -f output
+          git commit -m "BB Blast scanner $(date +%F)" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 15; done
+          exit 1
