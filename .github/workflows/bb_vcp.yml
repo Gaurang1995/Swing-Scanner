@@ -9,7 +9,7 @@ jobs:
     timeout-minutes: 350
     defaults:
       run:
-        working-directory: scanners
+        working-directory: scanner
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,4 +27,4 @@ jobs:
         with:
           name: bb_vcp-results
           if-no-files-found: error
-          path: scanners/BB_VCP_Condition_1_Scan_*.xlsx
+          path: scanner/BB_VCP_Condition_1_Scan_*.xlsx
