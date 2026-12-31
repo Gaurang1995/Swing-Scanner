@@ -1,0 +1,111 @@
+Killer Wave scan 01 Jan 2027 05:22 IST
+Signals in last 2 trading days: 108
+Symbol | Stock Name | Date | Time | Entry Price | Strategy | Source Sheet
+ADSL | Allied Digital Services Limited | 2026-12-31 | 12:15 | 90.1 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+APOLLOTYRE | Apollo Tyres Limited | 2026-12-31 | 12:15 | 430.8 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+APTECHT | Aptech Limited | 2026-12-31 | 12:15 | 68.34 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+ASHIANA | Ashiana Housing Limited | 2026-12-31 | 12:15 | 341.65 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+BSE | BSE (Bombay stock exchange) Ltd | 2026-12-31 | 12:15 | 4131.1001 | Lower BB Rejection + 20 SMA | FutIdx_Bullish_Lower_BB
+CHOLAHLDNG | Cholamandalam Financial Holdings Ltd | 2026-12-31 | 12:15 | 1305.4 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+DOMS | Doms Industries Ltd | 2026-12-31 | 12:15 | 2175 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+GAUDIUMIVF | Gaudium IVF and Women Health Ltd | 2026-12-31 | 12:15 | 83.5 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+GPIL | Godawari Power And Ispat Limited | 2026-12-31 | 12:15 | 199.32 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+HCL-INSYS | Hcl Infosystems Limited | 2026-12-31 | 12:15 | 9.74 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+JUSTDIAL | Just Dial Limited | 2026-12-31 | 12:15 | 662.2 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+LTFOODS | L T Foods Ltd | 2026-12-31 | 12:15 | 407.7 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+RAINBOW | Rainbow Childrens Medicare Ltd | 2026-12-31 | 12:15 | 1309.7 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+RAMCOCEM | The Ramco Cements Limited | 2026-12-31 | 12:15 | 687.1 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+RSWM | Rswm Limited | 2026-12-31 | 12:15 | 188.96 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+SAREGAMA | Saregama India Limited | 2026-12-31 | 12:15 | 526.75 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+SURAKSHA | Suraksha Diagnostic Ltd | 2026-12-31 | 12:15 | 313 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+TCI | Transport Corporation Of India Limited | 2026-12-31 | 12:15 | 723.15 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+UBL | United Breweries Limited | 2026-12-31 | 12:15 | 1229.2 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+VISL | Vedanta Iron & Steel Ltd | 2026-12-31 | 12:15 | 20.3 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+VOEPL | Virtuoso Optoelectronics Ltd | 2026-12-31 | 12:15 | 456.1 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+ZFCVINDIA | ZF Commercial Vehicle Control System India Ltd | 2026-12-31 | 12:15 | 1936.4 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+ASIANPAINT | Asian Paints Limited | 2026-12-31 | 11:15 | 2452.3 | Lower BB Rejection + 20 SMA | FutIdx_Bullish_Lower_BB
+HNDFDS | Hindustan Foods Ltd | 2026-12-31 | 11:15 | 561.1 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+JASH | Jash Engineering Ltd | 2026-12-31 | 11:15 | 523.25 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+NAVNETEDUL | Navneet Education Limited | 2026-12-31 | 11:15 | 125.22 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+PASUPTAC | Pasupati Acrylon Ltd | 2026-12-31 | 11:15 | 57.33 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+PNB | Punjab National Bank Ltd | 2026-12-31 | 11:15 | 141.82 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+SANATHAN | Sanathan Textiles Ltd | 2026-12-31 | 11:15 | 631.15 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+APTUS | Aptus Value Housing Finance India Ltd | 2026-12-31 | 10:15 | 162.54 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+ARVINDFASN | Arvind Fashions Ltd | 2026-12-31 | 10:15 | 317.45 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+AXISBANK | Axis Bank Limited | 2026-12-31 | 10:15 | 1390.1 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+AYE | Aye Finance Ltd | 2026-12-31 | 10:15 | 111.4 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+BIOCON | Biocon Limited | 2026-12-31 | 10:15 | 428 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+BRIGADE | Brigade Enterprises Limited | 2026-12-31 | 10:15 | 545.75 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+CLSEL | Chamanlal Setia Exports Ltd | 2026-12-31 | 10:15 | 254.5 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+CONCOR | Container Corporation Of India Limited | 2026-12-31 | 10:15 | 393.5 | Lower BB Rejection + 20 SMA | FutIdx_Bullish_Lower_BB
+EICHERMOT | Eicher Motors Limited | 2026-12-31 | 10:15 | 8476 | Lower BB Rejection + 20 SMA | FutIdx_Bullish_Lower_BB
+EIEL | Enviro Infra Engineers Ltd | 2026-12-31 | 10:15 | 146.18 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+EMIL | Electronics Mart India Ltd | 2026-12-31 | 10:15 | 128.92 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+FAZE3Q | Faze Three Ltd | 2026-12-31 | 10:15 | 647.8 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+FORCEMOT | Force Motors Ltd | 2026-12-31 | 10:15 | 26315 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+GLENMARK | Glenmark Pharmaceuticals Limited | 2026-12-31 | 10:15 | 3293.2 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+GLOBECIVIL | GLOBECIVIL | 2026-12-31 | 10:15 | 34.35 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+HAPPSTMNDS | Happiest Minds Technologies Ltd | 2026-12-31 | 10:15 | 281 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+HNGSNGBEES | Nippon India ETF Hang Seng Bees | 2026-12-31 | 10:15 | 423.29 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+IIFLCAPS | IIFL Capital Services Ltd | 2026-12-31 | 10:15 | 321.5 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+INDUSINDBK | Indusind Bank Limited | 2026-12-31 | 10:15 | 997.05 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+INDUSTOWER | Indus Towers Ltd (Bharti Infratel) | 2026-12-31 | 10:15 | 359.65 | Lower BB Rejection + 20 SMA | FutIdx_Bullish_Lower_BB
+KAPSTON | Kapston Services Ltd | 2026-12-31 | 10:15 | 118.85 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+KFINTECH | KFin Technologies Ltd | 2026-12-31 | 10:15 | 979.3 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+LT | Larsen & Toubro Limited | 2026-12-31 | 10:15 | 4155.2002 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+LTM | LTIMindtree Ltd | 2026-12-31 | 10:15 | 4071.5 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+MAHABANK | Bank Of Maharashtra Ltd | 2026-12-31 | 10:15 | 85.12 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+MANALIPETC | Manali Petrochemicals Limited | 2026-12-31 | 10:15 | 68.59 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+MHRIL | Mahindra Holidays & Resorts India Limited | 2026-12-31 | 10:15 | 178.65 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+NATCOPHARM | Natco Pharma Limited | 2026-12-31 | 10:15 | 864.9 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+NHPC | Nhpc Limited | 2026-12-31 | 10:15 | 76.38 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+NIFTYQLITY | Aditya Birla Sun Life Nifty 200 Quality 30 ETF | 2026-12-31 | 10:15 | 20.61 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+NUVOCO | Nuvoco Vistas Corporation Ltd | 2026-12-31 | 10:15 | 337.95 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+PARASHLTH | Paras Healthcare Ltd | 2026-12-31 | 10:15 | 876.5 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+PRABHA | Prabha Energy Ltd | 2026-12-31 | 10:15 | 162.95 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+REPCOHOME | Repco Home Finance Limited | 2026-12-31 | 10:15 | 316.65 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+SUNPHARMA | Sun Pharmaceuticals Industries Limited | 2026-12-31 | 10:15 | 2123.5 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+TCS | Tata Consultancy Services Limited | 2026-12-31 | 10:15 | 2510.5 | Lower BB Rejection + 20 SMA | FutIdx_Bullish_Lower_BB
+THOMASCOTT | Thomas Scott (india) Limited | 2026-12-31 | 10:15 | 314.35 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+TITAN | Titan Company Limited | 2026-12-31 | 10:15 | 4716.6001 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+TORNTPHARM | Torrent Pharmaceuticals Limited | 2026-12-31 | 10:15 | 5102 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+ULTRAMAR | Ultramarine & Pigments Ltd | 2026-12-31 | 10:15 | 359.1 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+VIJAYA | Vijaya Diagnostic Centre Ltd | 2026-12-31 | 10:15 | 1558.3 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+VNL | Vishal Nirmiti Ltd | 2026-12-31 | 10:15 | 114.31 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+WAKEFIT | Wakefit Innovations Ltd | 2026-12-31 | 10:15 | 149.69 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+WESTLIFE | Westlife Foodworld Ltd | 2026-12-31 | 10:15 | 584.85 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+YESBANK | Yes Bank Limited | 2026-12-31 | 10:15 | 20.94 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+ZYDUSLIFE | Zydus Lifesciences Ltd | 2026-12-31 | 10:15 | 1290.6 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+AZADIND | Azad India Mobility Ltd | 2026-12-30 | 11:15 | 14.65 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+FORCEMOT | Force Motors Ltd | 2026-12-30 | 11:15 | 26615 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+AAKASH | Aakash Exploration Services Ltd | 2026-12-30 | 10:15 | 6.93 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+ADANIENSOL | Adani Energy Solutions Ltd | 2026-12-30 | 10:15 | 1236.7 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+AMBUJACEM | Ambuja Cements Limited | 2026-12-30 | 10:15 | 327.15 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+ASTRAL | Astral Ltd | 2026-12-30 | 10:15 | 1123.2 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+AWFIS | AWFIS Space Solutions Ltd | 2026-12-30 | 10:15 | 242 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+BHARATRAS | Bharat Rasayan Limited | 2026-12-30 | 10:15 | 922.75 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+BHEL | Bharat Heavy Electricals Limited | 2026-12-30 | 10:15 | 441.25 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+CORONA | Corona Remedies Ltd | 2026-12-30 | 10:15 | 2621.2 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+CROMPTON | Crompton Greaves Consumer Electricals Limited | 2026-12-30 | 10:15 | 215.51 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+FLUOROCHEM | Gujarat Fluorochemicals Ltd | 2026-12-30 | 10:15 | 5500 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+GODREJCP | Godrej Consumer Products Limited | 2026-12-30 | 10:15 | 849.2 | Lower BB Rejection + 20 SMA | FutIdx_Bullish_Lower_BB
+GVT&D | GE Vernova T&D India Ltd | 2026-12-30 | 10:15 | 4005.3999 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+HAVELLS | Havells India Limited | 2026-12-30 | 10:15 | 1022 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+HONASA | Honasa Consumer Ltd | 2026-12-30 | 10:15 | 577.5 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+IEX | Indian Energy Exchange Ltd | 2026-12-30 | 10:15 | 105.78 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+KARURVYSYA | Karur Vysya Bank Limited | 2026-12-30 | 10:15 | 301.65 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+KEI | Kei Industries Limited | 2026-12-30 | 10:15 | 3451.1001 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+LIQUID1 | Kotak Nifty 1D Rate Liquid ETF | 2026-12-30 | 10:15 | 1139.74 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+LTF | L&T Finance Ltd | 2026-12-30 | 10:15 | 262.8 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+LUPIN | Lupin Limited | 2026-12-30 | 10:15 | 2097.1001 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+MADHAVIPL | Madhav Infra Projects Ltd | 2026-12-30 | 10:15 | 6.97 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+MANKIND | Mankind Pharma Ltd | 2026-12-30 | 10:15 | 2811.5 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+MARALOVER | Maral Overseas Limited | 2026-12-30 | 10:15 | 54.43 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+MPHASIS | Mphasis Limited | 2026-12-30 | 10:15 | 2269.2 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+NMDC | Nmdc Limited | 2026-12-30 | 10:15 | 64.13 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+PETRONET | Petronet Lng Limited | 2026-12-30 | 10:15 | 339.8 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+POWERINDIA | Hitachi Energy India Ltd | 2026-12-30 | 10:15 | 30125 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
+RADICO | Radico Khaitan Limited | 2026-12-30 | 10:15 | 4301.6001 | Lower BB Rejection + 20 SMA | FutIdx_Bullish_Lower_BB
+RAMAPHO | Rama Phosphates Ltd | 2026-12-30 | 10:15 | 114 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+TARAPUR | Tarapur Transformers Limited | 2026-12-30 | 10:15 | 11.88 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
+UJJIVANSFB | Ujjivan Small Finance Bank Ltd | 2026-12-30 | 10:15 | 52.8 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
