@@ -30,14 +30,8 @@ jobs:
           rm -rf output/monthly
           mkdir -p output/monthly
           mv output/monthly_scan_*.xlsx output/monthly/
-      - name: Save output to repo
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A -f output
-          git commit -m "Monthly Scan $(date +%F)" || exit 0
-          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 15; done
-          exit 1
+      - name: Build message and Excel
+        run: python tools/make_report.py monthly
       - name: Email results
         uses: dawidd6/action-send-mail@v3
         with:
@@ -48,5 +42,13 @@ jobs:
           subject: Monthly Scan results
           to: gaurangmachhi2020@gmail.com
           from: GitHub Scanner
-          body: Monthly Scan results attached.
-          attachments: output/monthly/*.xlsx
+          body: file://output/monthly/monthly_message.txt
+          attachments: output/monthly/monthly_report.xlsx,output/monthly/monthly_message.txt
+      - name: Save output to repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A -f output
+          git commit -m "Monthly Scan $(date +%F)" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 15; done
+          exit 1

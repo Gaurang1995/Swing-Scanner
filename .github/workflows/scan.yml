@@ -30,14 +30,8 @@ jobs:
           rm -rf output/rsi2
           mkdir -p output/rsi2
           mv output/swing_scan_*.xlsx output/rsi2/
-      - name: Save output to repo
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A -f output
-          git commit -m "RSI2 Daily Swing Scan $(date +%F)" || exit 0
-          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 15; done
-          exit 1
+      - name: Build message and Excel
+        run: python tools/make_report.py rsi2
       - name: Email results
         uses: dawidd6/action-send-mail@v3
         with:
@@ -48,5 +42,13 @@ jobs:
           subject: RSI2 Daily Swing Scan results
           to: gaurangmachhi2020@gmail.com
           from: GitHub Scanner
-          body: RSI2 Daily Swing Scan results attached.
-          attachments: output/rsi2/*.xlsx
+          body: file://output/rsi2/rsi2_message.txt
+          attachments: output/rsi2/rsi2_report.xlsx,output/rsi2/rsi2_message.txt
+      - name: Save output to repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A -f output
+          git commit -m "RSI2 Daily Swing Scan $(date +%F)" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 15; done
+          exit 1

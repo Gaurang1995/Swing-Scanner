@@ -34,14 +34,8 @@ jobs:
           mkdir -p output/killer_wave
           cp scanner/Killer_Wave_Scanner.xlsx output/killer_wave/
           rm -f output/Killer_Wave_Scanner.xlsx
-      - name: Save output to repo
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A -f output
-          git commit -m "Killer Wave Scan $(date +%F)" || exit 0
-          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 15; done
-          exit 1
+      - name: Build message and Excel
+        run: python tools/make_report.py killer_wave
       - name: Email results
         uses: dawidd6/action-send-mail@v3
         with:
@@ -52,5 +46,13 @@ jobs:
           subject: Killer Wave Scan results
           to: gaurangmachhi2020@gmail.com
           from: GitHub Scanner
-          body: Killer Wave Scan results attached.
-          attachments: output/killer_wave/Killer_Wave_Scanner.xlsx
+          body: file://output/killer_wave/killer_wave_message.txt
+          attachments: output/killer_wave/killer_wave_report.xlsx,output/killer_wave/killer_wave_message.txt
+      - name: Save output to repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A -f output
+          git commit -m "Killer Wave Scan $(date +%F)" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 15; done
+          exit 1
