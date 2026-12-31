@@ -1,7 +1,5 @@
-name: Monthly scan
+name: Monthly Scan
 on:
-  schedule:
-    - cron: "30 11 1 * *"        # 5:00 PM IST, 1st of month
   workflow_dispatch:
 permissions:
   contents: write
@@ -32,9 +30,23 @@ jobs:
           rm -rf output/monthly
           mkdir -p output/monthly
           mv output/monthly_scan_*.xlsx output/monthly/
+      - name: Save output to repo
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A -f output
-          git commit -m "Monthly scan $(date +%F)" || exit 0
+          git commit -m "Monthly Scan $(date +%F)" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 15; done
           exit 1
+      - name: Email results
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.gmail.com
+          server_port: 465
+          username: ${{ secrets.MAIL_USER }}
+          password: ${{ secrets.MAIL_PASS }}
+          subject: Monthly Scan results
+          to: gaurangmachhi2020@gmail.com
+          from: GitHub Scanner
+          body: Monthly Scan results attached.
+          attachments: output/monthly/*.xlsx

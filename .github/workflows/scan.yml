@@ -1,7 +1,5 @@
-name: Daily swing scan
+name: RSI2 Daily Swing Scan
 on:
-  schedule:
-    - cron: "30 11 * * 1-5"        # 5:00 PM IST, Mon-Fri
   workflow_dispatch:
 permissions:
   contents: write
@@ -32,9 +30,23 @@ jobs:
           rm -rf output/rsi2
           mkdir -p output/rsi2
           mv output/swing_scan_*.xlsx output/rsi2/
+      - name: Save output to repo
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A -f output
-          git commit -m "Daily swing scan $(date +%F)" || exit 0
+          git commit -m "RSI2 Daily Swing Scan $(date +%F)" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 15; done
           exit 1
+      - name: Email results
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.gmail.com
+          server_port: 465
+          username: ${{ secrets.MAIL_USER }}
+          password: ${{ secrets.MAIL_PASS }}
+          subject: RSI2 Daily Swing Scan results
+          to: gaurangmachhi2020@gmail.com
+          from: GitHub Scanner
+          body: RSI2 Daily Swing Scan results attached.
+          attachments: output/rsi2/*.xlsx

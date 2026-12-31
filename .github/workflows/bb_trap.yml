@@ -1,7 +1,5 @@
-name: BB Trap scanner
+name: BB Trap Scan
 on:
-  schedule:
-    - cron: "0 12 * * 1-5"        # 5:30 PM IST, Mon-Fri
   workflow_dispatch:
 permissions:
   contents: write
@@ -35,9 +33,23 @@ jobs:
           rm -rf output/bb_trap
           mkdir -p output/bb_trap
           cp scanner/BB_Trap_Signals.xlsx output/bb_trap/
+      - name: Save output to repo
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A -f output
-          git commit -m "BB Trap scanner $(date +%F)" || exit 0
+          git commit -m "BB Trap Scan $(date +%F)" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 15; done
           exit 1
+      - name: Email results
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.gmail.com
+          server_port: 465
+          username: ${{ secrets.MAIL_USER }}
+          password: ${{ secrets.MAIL_PASS }}
+          subject: BB Trap Scan results
+          to: gaurangmachhi2020@gmail.com
+          from: GitHub Scanner
+          body: BB Trap Scan results attached.
+          attachments: output/bb_trap/BB_Trap_Signals.xlsx
