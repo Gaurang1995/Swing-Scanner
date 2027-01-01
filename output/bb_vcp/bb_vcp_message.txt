@@ -1,0 +1,32 @@
+BB VCP scan 01 Jan 2027 16:32 IST
+Signals in last 7 trading days: 29
+Symbol | Stock Name | Entry Date | Entry Close | EPS Growth % | Sales Growth %
+BAJAJ-AUTO | Bajaj Auto Limited | 2027-01-01 00:00:00 | 10845 | 64 | 60
+KRISHANA | Krishana Phoschem Ltd | 2027-01-01 00:00:00 | 257.75 | 136 | 16
+LUMAXTECH | Lumax Auto Technologies Limited | 2027-01-01 00:00:00 | 2878.6 | 58 | 35
+MBAPL | Madhya Bharat Agro Products Ltd | 2027-01-01 00:00:00 | 209.02 | 151 | 59
+MEESHO | Meesho Ltd | 2027-01-01 00:00:00 | 289.15 | 87 | 34
+SHOPERSTOP | Shoppers Stop Limited | 2027-01-01 00:00:00 | 439.65 | 115 | 9
+GABRIEL | Gabriel India Limited | 2026-12-31 00:00:00 | 1545.4 | 41 | 36
+KRISHANA | Krishana Phoschem Ltd | 2026-12-31 00:00:00 | 256.04 | 136 | 16
+LUMAXTECH | Lumax Auto Technologies Limited | 2026-12-31 00:00:00 | 2879.9 | 58 | 35
+PHOENIXLTD | The Phoenix Mills Limited | 2026-12-31 00:00:00 | 2414.5 | 7 | 3
+POWERGRID | Power Grid Corporation Of India Limited | 2026-12-31 00:00:00 | 272.9 | 6 | 3
+TBOTEK | TBO Tek Ltd | 2026-12-31 00:00:00 | 1660.6 | 12 | 53
+ANMOL | Anmol India Ltd | 2026-12-30 00:00:00 | 12.39 | 5600 | 17
+DIVISLAB | Divi's Laboratories Limited | 2026-12-30 00:00:00 | 13290 | 64 | 35
+SCPL | Sheetal Cool Products Ltd | 2026-12-30 00:00:00 | 939.95 | 103 | 17
+BBL | Bharat Bijlee Limited | 2026-12-29 00:00:00 | 2858.4 | 63 | 55
+LUMAXTECH | Lumax Auto Technologies Limited | 2026-12-29 00:00:00 | 2746.6 | 58 | 35
+NRAIL | N R Agarwal Industries Ltd | 2026-12-29 00:00:00 | 764.5 | 2190 | 27
+LUMAXTECH | Lumax Auto Technologies Limited | 2026-12-28 00:00:00 | 2719 | 58 | 35
+NEPHROPLUS | Nephrocare Health Services Ltd | 2026-12-28 00:00:00 | 704.7 | 455 | 23
+YESBANK | Yes Bank Limited | 2026-12-28 00:00:00 | 21.2 | 67 | 16
+MARKOLINES | Markolines Pavement Technologies Ltd | 2026-12-24 00:00:00 | 171.5 | 27 | 11
+NRAIL | N R Agarwal Industries Ltd | 2026-12-24 00:00:00 | 735.2 | 2190 | 27
+AJAXENGG | Ajax Engineering Ltd | 2026-12-23 00:00:00 | 748.9 | 30 | 9
+GOPAL | Gopal Snacks Ltd | 2026-12-23 00:00:00 | 278.2 | 79 | 23
+MARKOLINES | Markolines Pavement Technologies Ltd | 2026-12-23 00:00:00 | 170.98 | 27 | 11
+NRAIL | N R Agarwal Industries Ltd | 2026-12-23 00:00:00 | 695.8 | 2190 | 27
+SJVN | Sjvn Limited | 2026-12-23 00:00:00 | 67.63 | 115 | 117
+SUDARSCHEM | Sudarshan Chemical Industries Limited | 2026-12-23 00:00:00 | 1168.6 | 133 | 15
