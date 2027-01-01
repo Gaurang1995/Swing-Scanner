@@ -1,0 +1,10 @@
+BB Blast scan 01 Jan 2027 05:31 IST
+Signals in last 3 months: 7
+Symbol | Breakout Date | Previous Close | Sales Growth % | NI Growth %
+AVTNPL |  | 87.83999633789062 | 36.0 | 132.0
+DHANBANK |  | 31.270000457763672 | 24.0 | 109.0
+FLUOROCHEM |  | 4248.2001953125 | 45.0 | 36.0
+SANGAMIND |  | 608.75 | 33.0 | 131.0
+ONWARDTEC |  | 288.3500061035156 | 22.0 | 40.0
+SHYAMMETL |  | 1065.0 | 34.0 | 95.0
+SMCGLOBAL |  | 79.27999877929688 | 21.0 | 35.0
