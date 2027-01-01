@@ -1,5 +1,5 @@
-Killer Wave scan 01 Jan 2027 05:22 IST
-Signals in last 2 trading days: 108
+Killer Wave scan 01 Jan 2027 11:35 IST
+Signals in last 2 trading days: 75
 Symbol | Stock Name | Date | Time | Entry Price | Strategy | Source Sheet
 ADSL | Allied Digital Services Limited | 2026-12-31 | 12:15 | 90.1 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
 APOLLOTYRE | Apollo Tyres Limited | 2026-12-31 | 12:15 | 430.8 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
@@ -76,36 +76,3 @@ WAKEFIT | Wakefit Innovations Ltd | 2026-12-31 | 10:15 | 149.69 | Lower BB Rejec
 WESTLIFE | Westlife Foodworld Ltd | 2026-12-31 | 10:15 | 584.85 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
 YESBANK | Yes Bank Limited | 2026-12-31 | 10:15 | 20.94 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
 ZYDUSLIFE | Zydus Lifesciences Ltd | 2026-12-31 | 10:15 | 1290.6 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
-AZADIND | Azad India Mobility Ltd | 2026-12-30 | 11:15 | 14.65 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
-FORCEMOT | Force Motors Ltd | 2026-12-30 | 11:15 | 26615 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
-AAKASH | Aakash Exploration Services Ltd | 2026-12-30 | 10:15 | 6.93 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
-ADANIENSOL | Adani Energy Solutions Ltd | 2026-12-30 | 10:15 | 1236.7 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
-AMBUJACEM | Ambuja Cements Limited | 2026-12-30 | 10:15 | 327.15 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
-ASTRAL | Astral Ltd | 2026-12-30 | 10:15 | 1123.2 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
-AWFIS | AWFIS Space Solutions Ltd | 2026-12-30 | 10:15 | 242 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
-BHARATRAS | Bharat Rasayan Limited | 2026-12-30 | 10:15 | 922.75 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
-BHEL | Bharat Heavy Electricals Limited | 2026-12-30 | 10:15 | 441.25 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
-CORONA | Corona Remedies Ltd | 2026-12-30 | 10:15 | 2621.2 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
-CROMPTON | Crompton Greaves Consumer Electricals Limited | 2026-12-30 | 10:15 | 215.51 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
-FLUOROCHEM | Gujarat Fluorochemicals Ltd | 2026-12-30 | 10:15 | 5500 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
-GODREJCP | Godrej Consumer Products Limited | 2026-12-30 | 10:15 | 849.2 | Lower BB Rejection + 20 SMA | FutIdx_Bullish_Lower_BB
-GVT&D | GE Vernova T&D India Ltd | 2026-12-30 | 10:15 | 4005.3999 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
-HAVELLS | Havells India Limited | 2026-12-30 | 10:15 | 1022 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
-HONASA | Honasa Consumer Ltd | 2026-12-30 | 10:15 | 577.5 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
-IEX | Indian Energy Exchange Ltd | 2026-12-30 | 10:15 | 105.78 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
-KARURVYSYA | Karur Vysya Bank Limited | 2026-12-30 | 10:15 | 301.65 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
-KEI | Kei Industries Limited | 2026-12-30 | 10:15 | 3451.1001 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
-LIQUID1 | Kotak Nifty 1D Rate Liquid ETF | 2026-12-30 | 10:15 | 1139.74 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
-LTF | L&T Finance Ltd | 2026-12-30 | 10:15 | 262.8 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
-LUPIN | Lupin Limited | 2026-12-30 | 10:15 | 2097.1001 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
-MADHAVIPL | Madhav Infra Projects Ltd | 2026-12-30 | 10:15 | 6.97 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
-MANKIND | Mankind Pharma Ltd | 2026-12-30 | 10:15 | 2811.5 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
-MARALOVER | Maral Overseas Limited | 2026-12-30 | 10:15 | 54.43 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
-MPHASIS | Mphasis Limited | 2026-12-30 | 10:15 | 2269.2 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
-NMDC | Nmdc Limited | 2026-12-30 | 10:15 | 64.13 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
-PETRONET | Petronet Lng Limited | 2026-12-30 | 10:15 | 339.8 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
-POWERINDIA | Hitachi Energy India Ltd | 2026-12-30 | 10:15 | 30125 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
-RADICO | Radico Khaitan Limited | 2026-12-30 | 10:15 | 4301.6001 | Lower BB Rejection + 20 SMA | FutIdx_Bullish_Lower_BB
-RAMAPHO | Rama Phosphates Ltd | 2026-12-30 | 10:15 | 114 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
-TARAPUR | Tarapur Transformers Limited | 2026-12-30 | 10:15 | 11.88 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
-UJJIVANSFB | Ujjivan Small Finance Bank Ltd | 2026-12-30 | 10:15 | 52.8 | Upper BB Rejection + 20 SMA | FutIdx_Bearish_Upper_BB
