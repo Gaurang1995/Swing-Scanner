@@ -1,4 +1,4 @@
-Killer Wave scan 01 Jan 2027 11:35 IST
+Killer Wave scan 01 Jan 2027 12:35 IST
 Signals in last 2 trading days: 75
 Symbol | Stock Name | Date | Time | Entry Price | Strategy | Source Sheet
 ADSL | Allied Digital Services Limited | 2026-12-31 | 12:15 | 90.1 | Lower BB Rejection + 20 SMA | Stock_Bullish_Lower_BB
