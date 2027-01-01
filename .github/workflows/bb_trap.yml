@@ -52,6 +52,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A -f output
-          git commit -m "BB Trap Scan $(date +%F)" || exit 0
-          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 15; done
+          git commit -m "${{ github.workflow }} $(date +%F)" || exit 0
+          for i in 1 2 3 4 5; do
+            if git pull --rebase -X theirs origin main && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 15
+          done
           exit 1
