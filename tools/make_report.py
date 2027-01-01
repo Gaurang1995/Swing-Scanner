@@ -45,7 +45,7 @@ SPECS = {
                        ("Sales Growth %", ["sales growth %", "sales growth"])]),
     "bb_blast": dict(name="BB Blast", pattern="output/bb_blast/*.csv", sheet=None,
                      window="last 3 months", cols=[
-                         ("Symbol", ["symbol"]), ("Breakout Month", ["breakout_month", "breakout month", "breakout date", "breakout_date"]),
+                         ("Symbol", ["symbol"]), ("Breakout Month", ["BREAKOUT_MONTH", "breakout month", "breakout date", "breakout_date"]),
                          ("Previous Close", ["previous close", "prev close", "previous_close"]),
                          ("Sales Growth %", ["sales growth", "sales_growth"]),
                          ("NI Growth %", ["ni growth", "ni_growth", "net income growth"])]),
