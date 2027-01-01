@@ -45,7 +45,7 @@ SPECS = {
                        ("Sales Growth %", ["sales growth %", "sales growth"])]),
     "bb_blast": dict(name="BB Blast", pattern="output/bb_blast/*.csv", sheet=None,
                      window="last 3 months", cols=[
-                         ("Symbol", ["symbol"]), ("Breakout Date", ["breakout date", "breakout_date", "date"]),
+                         ("Symbol", ["symbol"]), ("Breakout Month", ["breakout_month", "breakout month", "breakout date", "breakout_date"]),
                          ("Previous Close", ["previous close", "prev close", "previous_close"]),
                          ("Sales Growth %", ["sales growth", "sales_growth"]),
                          ("NI Growth %", ["ni growth", "ni_growth", "net income growth"])]),
@@ -96,6 +96,8 @@ def build(key):
             df = df[df[act].astype(str).str.upper().str.startswith(s["only_action"])]
     df = df[out_cols].dropna(subset=[out_cols[0]])
     df = df[df[out_cols[0]].astype(str).str.strip() != ""]
+    if "Breakout Month" in df.columns:
+        df["Breakout Month"] = pd.to_datetime(df["Breakout Month"], errors="coerce").dt.strftime("%b-%Y").fillna("")
     if missing:
         print(f"[{key}] WARNING columns not found: {missing}. Available: {list(headers.values())}")
 
