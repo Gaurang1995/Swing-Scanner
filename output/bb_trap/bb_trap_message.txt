@@ -1,0 +1,7 @@
+BB Trap scan 01 Jan 2027 11:40 IST
+Signals in last 2 trading days: 4
+Symbol | Stock Name | Category | Entry Date Time | Entry Price | Source Sheet
+OSIAHYPER | Osia Hyper Retail Ltd | Equity | 2027-01-01 10:15 | 1.17 | BUY - Equity
+MOIPO | Motilal Oswal BSE Select IPO ETF | Equity | 2026-12-31 12:15 | 48.45 | BUY - Equity
+HEIDELBERG | Heidelbergcement India Limited | Equity | 2026-12-31 12:15 | 111.35 | BUY - Equity
+PDSL | PDS Ltd | Equity | 2026-12-31 11:15 | 431.65 | BUY - Equity
